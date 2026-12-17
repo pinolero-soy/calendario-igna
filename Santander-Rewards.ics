@@ -1,0 +1,845 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario de beneficios//Santander Rewards Chile//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Santander Rewards Chile
+X-WR-CALDESC:Selección de beneficios públicos de Santander Chile. Consult
+ a condiciones antes de comprar.
+X-WR-TIMEZONE:America/Santiago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:santander-rewards-comida-20261217@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Santander | La Yunta 40% · Calle y Barrio 30% +2
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nLa Yunta 40%\nCrédito\; local Manuel Montt 748\, Providen
+ cia\, El Bosque Central 18\, Las Condes\, o Tabancura 1344\, Vitacura\; to
+ pe $40.000/pedido\; no acumulable.\nVigencia hasta 31/12/2026.\nhttps://ba
+ nco.santander.cl/beneficios/promociones/la-yunta-2\n\nCalle y Barrio 30%\n
+ Crédito\; Manuel Claro 299\, Providencia\; tope $40.000/pedido\; solicita
+ r descuento\; excluye propina\, menú y happy hour\; no acumulable.\nVigen
+ cia hasta 31/12/2026.\nhttps://banco.santander.cl/beneficios/promociones/c
+ alle-y-barrio\n\nWork/Café 30%\nCrédito y débito\; locales y workcafe.c
+ l\; pedir descuento\; sin tope\; revisar horario.\nVigencia hasta 31/12/20
+ 26.\nhttps://banco.santander.cl/beneficios?slug=work-cafe-5\n\nLa Dicha 50
+ % [AMEX]\nSolo nuevas American Express Santander The Platinum Card\, World
+ Member Limited\, WorldMember y Platinum LATAM Pass\; presencial Alonso de 
+ Córdova 4355\, local 202\, Vitacura\; tope diario $50.000 según página 
+ general\, sujeto a bases por cuenta y mes\; no acumulable\, excluye propin
+ a y delivery\; feriados y fechas especiales sujetos a decisión del restau
+ rante.\nVigencia hasta 28/02/2027.\nhttps://banco.santander.cl/personas/ta
+ rjetas-de-credito/promociones/amexforfoodies\n\nPortal oficial: https://ba
+ nco.santander.cl/beneficios
+CATEGORIES:Comida y restaurantes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-compras-20261217@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Santander | Bamers 40% · Viuty 15% +2
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nBamers 40%\nCrédito\; tiendas físicas\; tope $40.000\; n
+ o acumulable.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/bene
+ ficios/promociones/bamers-3\n\nViuty 15%\nCrédito y débito\; tienda y vi
+ uty.cl\; código SANTANDER15\; excluye profesionales y facturas\; no acumu
+ lable\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.sant
+ ander.cl/beneficios/promociones/viuty\n\nWild Food 20%\nCrédito y débito
+ \; tienda y thewildfoods.com\; código primeros 6 dígitos\; excluye Whey\
+ ; no acumulable\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://
+ banco.santander.cl/beneficios/promociones/wild-food\n\nMindset 20%\nCrédi
+ to y débito\; mindsetchile.com\; artículos deportivos\; código primeros
+  6 dígitos\; no acumulable\; tope no publicado.\nVigencia hasta 31/12/202
+ 6.\nhttps://banco.santander.cl/beneficios?slug=mindset\n\nPortal oficial: 
+ https://banco.santander.cl/beneficios
+CATEGORIES:Compras y deporte
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-comida-20261218@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Santander | Do Sushi 40% · Work/Café 30% +2
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nDo Sushi 40%\nCrédito\; local y online\; máximo $40.000/
+ pedido\; no acumulable.\nVigencia hasta 31/12/2026.\nhttps://banco.santand
+ er.cl/beneficios/promociones/do-sushi-5\n\nWork/Café 30%\nCrédito y déb
+ ito\; locales y workcafe.cl\; pedir descuento\; sin tope\; revisar horario
+ .\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/beneficios?slug=
+ work-cafe-5\n\nCarmine 40% [WorldMember]\nSolo Crédito WorldMember LATAM 
+ Pass\; local Nueva Costanera 3900\; máximo $100.000/pedido\; no acumulabl
+ e.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/beneficios/prom
+ ociones/carmine\n\nKATŌ 50% [AMEX]\nSolo nuevas American Express Santande
+ r The Platinum Card\, WorldMember Limited\, WorldMember y Platinum LATAM P
+ ass\; presencial Isidora Goyenechea 3275\, local 2\, Las Condes\; tope dia
+ rio $50.000 según página general\, sujeto a bases por cuenta y mes\; no 
+ acumulable\, excluye propina y delivery\; feriados y fechas especiales suj
+ etos a decisión del restaurante.\nVigencia hasta 28/02/2027.\nhttps://ban
+ co.santander.cl/personas/tarjetas-de-credito/promociones/amexforfoodies\n\
+ nPortal oficial: https://banco.santander.cl/beneficios
+CATEGORIES:Comida y restaurantes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-compras-20261218@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Santander | Wild Food 20% · Mindset 20%
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nWild Food 20%\nCrédito y débito\; tienda y thewildfoods.
+ com\; código primeros 6 dígitos\; excluye Whey\; no acumulable\; tope no
+  publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/benefi
+ cios/promociones/wild-food\n\nMindset 20%\nCrédito y débito\; mindsetchi
+ le.com\; artículos deportivos\; código primeros 6 dígitos\; no acumulab
+ le\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santand
+ er.cl/beneficios?slug=mindset\n\nPortal oficial: https://banco.santander.c
+ l/beneficios
+CATEGORIES:Compras y deporte
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-comida-20261219@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Santander | Lumiere Bistró 40%
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nLumiere Bistró 40%\nCrédito\; Puerta del Sol 19\, Las Co
+ ndes\; máximo $40.000/pedido\; no acumulable.\nVigencia hasta 31/12/2026.
+ \nhttps://banco.santander.cl/beneficios?slug=lumiere-bistro\n\nRonda 50% [
+ AMEX]\nSolo nuevas American Express Santander The Platinum Card\, WorldMem
+ ber Limited\, WorldMember y Platinum LATAM Pass\; presencial Av. Nueva Cos
+ tanera 3950\, Vitacura\; tope diario $50.000 según página general\, suje
+ to a bases por cuenta y mes\; no acumulable\, excluye propina y delivery\;
+  feriados y fechas especiales sujetos a decisión del restaurante.\nVigenc
+ ia hasta 28/02/2027.\nhttps://banco.santander.cl/personas/tarjetas-de-cred
+ ito/promociones/amexforfoodies\n\nPortal oficial: https://banco.santander.
+ cl/beneficios
+CATEGORIES:Comida y restaurantes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-compras-20261219@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Santander | Wild Food 20% · Mindset 20%
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nWild Food 20%\nCrédito y débito\; tienda y thewildfoods.
+ com\; código primeros 6 dígitos\; excluye Whey\; no acumulable\; tope no
+  publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/benefi
+ cios/promociones/wild-food\n\nMindset 20%\nCrédito y débito\; mindsetchi
+ le.com\; artículos deportivos\; código primeros 6 dígitos\; no acumulab
+ le\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santand
+ er.cl/beneficios?slug=mindset\n\nPortal oficial: https://banco.santander.c
+ l/beneficios
+CATEGORIES:Compras y deporte
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-comida-20261220@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Santander | Pizzería Popular 40%
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nPizzería Popular 40%\nCrédito\; local Alonso de Córdova
+  4236\, Vitacura\; tope $40.000\; no acumulable.\nVigencia hasta 31/12/202
+ 6.\nhttps://banco.santander.cl/beneficios/promociones/pizzeria-popular\n\n
+ Sicily 50% [AMEX]\nSolo nuevas American Express Santander The Platinum Car
+ d\, WorldMember Limited\, WorldMember y Platinum LATAM Pass\; presencial A
+ lonso de Córdova 4226\, Vitacura\; tope diario $50.000 según página gen
+ eral\, sujeto a bases por cuenta y mes\; no acumulable\, excluye propina y
+  delivery\; feriados y fechas especiales sujetos a decisión del restauran
+ te.\nVigencia hasta 28/02/2027.\nhttps://banco.santander.cl/personas/tarje
+ tas-de-credito/promociones/amexforfoodies\n\nPortal oficial: https://banco
+ .santander.cl/beneficios
+CATEGORIES:Comida y restaurantes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-compras-20261220@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Santander | Wild Food 20% · Mindset 20%
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nWild Food 20%\nCrédito y débito\; tienda y thewildfoods.
+ com\; código primeros 6 dígitos\; excluye Whey\; no acumulable\; tope no
+  publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/benefi
+ cios/promociones/wild-food\n\nMindset 20%\nCrédito y débito\; mindsetchi
+ le.com\; artículos deportivos\; código primeros 6 dígitos\; no acumulab
+ le\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santand
+ er.cl/beneficios?slug=mindset\n\nPortal oficial: https://banco.santander.c
+ l/beneficios
+CATEGORIES:Compras y deporte
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-comida-20261221@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Santander | Kobo Sushi 40% · Work/Café 40% +1
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nKobo Sushi 40%\nCrédito\; local o kobo.cl\; código: prim
+ eros 6 dígitos de tarjeta\; tope $40.000/pedido\; no acumulable.\nVigenci
+ a hasta 31/12/2026.\nhttps://banco.santander.cl/beneficios/promociones/kob
+ o-2\n\nWork/Café 40%\nCrédito y débito\; locales y workcafe.cl\; pedir 
+ descuento\; sin tope\; revisar horario.\nVigencia hasta 31/12/2026.\nhttps
+ ://banco.santander.cl/beneficios?slug=work-cafe-5\n\nVinolia 50% [AMEX]\nS
+ olo nuevas American Express Santander The Platinum Card\, WorldMember Limi
+ ted\, WorldMember y Platinum LATAM Pass\; presencial Alonso de Monroy 2869
+ \, local 5\, Vitacura\; tope diario $50.000 según página general\, sujet
+ o a bases por cuenta y mes\; no acumulable\, excluye propina y delivery\; 
+ feriados y fechas especiales sujetos a decisión del restaurante.\nVigenci
+ a hasta 28/02/2027.\nhttps://banco.santander.cl/personas/tarjetas-de-credi
+ to/promociones/amexforfoodies\n\nPortal oficial: https://banco.santander.c
+ l/beneficios
+CATEGORIES:Comida y restaurantes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-compras-20261221@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Santander | Buffalo Chile 20% · Natura 15% +2
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nBuffalo Chile 20%\nCrédito y débito\; tiendas y buffaloc
+ hile.cl\; código BUFFALOSANTANDER\; compras superiores a $49.990\; acumul
+ able\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santa
+ nder.cl/beneficios/promociones/buffalo-chile\n\nNatura 15%\nCrédito y dé
+ bito\; tiendas físicas\; no acumulable\; excluye outlet\; tope no publica
+ do.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/beneficios?slu
+ g=natura-7\n\nWild Food 20%\nCrédito y débito\; tienda y thewildfoods.co
+ m\; código primeros 6 dígitos\; excluye Whey\; no acumulable\; tope no p
+ ublicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/benefici
+ os/promociones/wild-food\n\nMindset 20%\nCrédito y débito\; mindsetchile
+ .com\; artículos deportivos\; código primeros 6 dígitos\; no acumulable
+ \; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santander
+ .cl/beneficios?slug=mindset\n\nPortal oficial: https://banco.santander.cl/
+ beneficios
+CATEGORIES:Compras y deporte
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-comida-20261222@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Santander | Dominó 40% app / 20% local · Sushi Nikkei 17 40% +3
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nDominó 40% app / 20% local\nCrédito y débito\; app Club
+  Dominó: Cupones y Promos > código primeros 6 dígitos > Banco Santander
+ \; local: solicitar al pagar\; sin tope\; excluye aeropuerto\; no acumulab
+ le.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/beneficios/pro
+ mociones/domino-2\n\nSushi Nikkei 17 40%\nCrédito\; presencial Los Piñon
+ es 011\, Providencia\; máximo $40.000/pedido\; solicitar al pagar\; exclu
+ ye propina\, menú y happy hour\; no acumulable.\nVigencia hasta 31/12/202
+ 6.\nhttps://banco.santander.cl/beneficios/promociones/sushi-nikkei-17\n\nW
+ ork/Café 30%\nCrédito y débito\; locales y workcafe.cl\; pedir descuent
+ o\; sin tope\; revisar horario.\nVigencia hasta 31/12/2026.\nhttps://banco
+ .santander.cl/beneficios?slug=work-cafe-5\n\nPedidosYa Market 40%\nCrédit
+ o Santander\; online PedidosYa Market\; automático al pagar\; tope $10.00
+ 0\; 1 cupón mensual por usuario\; no acumulable. Condiciones en listado o
+ ficial Santander\; día y fecha final corroborados en publicación de dici
+ embre: https://puntoone.cl/pedidosya-market-martes-santander-40/ \; confir
+ mar en app antes de pagar.\nVigencia hasta 31/12/2026.\nhttps://banco.sant
+ ander.cl/beneficios/promociones/pedidosya-market\n\nCnit 50% [AMEX]\nSolo 
+ nuevas American Express Santander The Platinum Card\, WorldMember Limited\
+ , WorldMember y Platinum LATAM Pass\; presencial El Mañío 1632\, Vitacur
+ a\; tope diario $50.000 según página general\, sujeto a bases por cuenta
+  y mes\; no acumulable\, excluye propina y delivery\; feriados y fechas es
+ peciales sujetos a decisión del restaurante.\nVigencia hasta 28/02/2027.\
+ nhttps://banco.santander.cl/personas/tarjetas-de-credito/promociones/amexf
+ orfoodies\n\nPortal oficial: https://banco.santander.cl/beneficios
+CATEGORIES:Comida y restaurantes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-compras-20261222@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Santander | Buffalo Chile 20% · Wild Food 20% +1
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nBuffalo Chile 20%\nCrédito y débito\; tiendas y buffaloc
+ hile.cl\; código BUFFALOSANTANDER\; compras superiores a $49.990\; acumul
+ able\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santa
+ nder.cl/beneficios/promociones/buffalo-chile\n\nWild Food 20%\nCrédito y 
+ débito\; tienda y thewildfoods.com\; código primeros 6 dígitos\; excluy
+ e Whey\; no acumulable\; tope no publicado.\nVigencia hasta 31/12/2026.\nh
+ ttps://banco.santander.cl/beneficios/promociones/wild-food\n\nMindset 20%\
+ nCrédito y débito\; mindsetchile.com\; artículos deportivos\; código p
+ rimeros 6 dígitos\; no acumulable\; tope no publicado.\nVigencia hasta 31
+ /12/2026.\nhttps://banco.santander.cl/beneficios?slug=mindset\n\nPortal of
+ icial: https://banco.santander.cl/beneficios
+CATEGORIES:Compras y deporte
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-comida-20261223@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Santander | Streat Burger 40% · Gorilas 30% +3
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nStreat Burger 40%\nCrédito\; locales Santiago/carretera y
+  delivery PedidosYa\; tope $40.000/pedido\; 2 cupones semanales/persona\; 
+ excluye helados y combo full\; no acumulable.\nVigencia hasta 31/12/2026.\
+ nhttps://banco.santander.cl/beneficios?slug=streat-burger-2\n\nGorilas 30%
+ \nCrédito y débito\; Av. Vitacura 3396\; tope $40.000/pedido\; pedir des
+ cuento\; excluye propina\, menú y happy hour\; no acumulable.\nVigencia h
+ asta 31/12/2026.\nhttps://banco.santander.cl/beneficios/promociones/gorila
+ s\n\nWork/Café 30%\nCrédito y débito\; locales y workcafe.cl\; pedir de
+ scuento\; sin tope\; revisar horario.\nVigencia hasta 31/12/2026.\nhttps:/
+ /banco.santander.cl/beneficios?slug=work-cafe-5\n\nPiegari 40% [WorldMembe
+ r Limited]\nSolo Crédito WorldMember Limited LATAM Pass\; local Nueva Cos
+ tanera 4092\, Vitacura\; tope $100.000\; excluye propina\, menú y happy h
+ our\; no acumulable.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.
+ cl/beneficios/promociones/piegari-2\n\nLa Mesa 50% [AMEX]\nSolo nuevas Ame
+ rican Express Santander The Platinum Card\, WorldMember Limited\, WorldMem
+ ber y Platinum LATAM Pass\; presencial Alonso de Córdova 2767\, Vitacura\
+ ; tope diario $50.000 según página general\, sujeto a bases por cuenta y
+  mes\; no acumulable\, excluye propina y delivery\; feriados y fechas espe
+ ciales sujetos a decisión del restaurante.\nVigencia hasta 28/02/2027.\nh
+ ttps://banco.santander.cl/personas/tarjetas-de-credito/promociones/amexfor
+ foodies\n\nPortal oficial: https://banco.santander.cl/beneficios
+CATEGORIES:Comida y restaurantes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-compras-20261223@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Santander | Buffalo Chile 20% · Natura 15% +2
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nBuffalo Chile 20%\nCrédito y débito\; tiendas y buffaloc
+ hile.cl\; código BUFFALOSANTANDER\; compras superiores a $49.990\; acumul
+ able\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santa
+ nder.cl/beneficios/promociones/buffalo-chile\n\nNatura 15%\nCrédito y dé
+ bito\; tiendas físicas\; no acumulable\; excluye outlet\; tope no publica
+ do.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/beneficios?slu
+ g=natura-7\n\nWild Food 20%\nCrédito y débito\; tienda y thewildfoods.co
+ m\; código primeros 6 dígitos\; excluye Whey\; no acumulable\; tope no p
+ ublicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/benefici
+ os/promociones/wild-food\n\nMindset 20%\nCrédito y débito\; mindsetchile
+ .com\; artículos deportivos\; código primeros 6 dígitos\; no acumulable
+ \; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santander
+ .cl/beneficios?slug=mindset\n\nPortal oficial: https://banco.santander.cl/
+ beneficios
+CATEGORIES:Compras y deporte
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-comida-20261224@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Santander | La Yunta 40% · Calle y Barrio 30% +2
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nLa Yunta 40%\nCrédito\; local Manuel Montt 748\, Providen
+ cia\, El Bosque Central 18\, Las Condes\, o Tabancura 1344\, Vitacura\; to
+ pe $40.000/pedido\; no acumulable.\nVigencia hasta 31/12/2026.\nhttps://ba
+ nco.santander.cl/beneficios/promociones/la-yunta-2\n\nCalle y Barrio 30%\n
+ Crédito\; Manuel Claro 299\, Providencia\; tope $40.000/pedido\; solicita
+ r descuento\; excluye propina\, menú y happy hour\; no acumulable.\nVigen
+ cia hasta 31/12/2026.\nhttps://banco.santander.cl/beneficios/promociones/c
+ alle-y-barrio\n\nWork/Café 30%\nCrédito y débito\; locales y workcafe.c
+ l\; pedir descuento\; sin tope\; revisar horario.\nVigencia hasta 31/12/20
+ 26.\nhttps://banco.santander.cl/beneficios?slug=work-cafe-5\n\nLa Dicha 50
+ % [AMEX]\nSolo nuevas American Express Santander The Platinum Card\, World
+ Member Limited\, WorldMember y Platinum LATAM Pass\; presencial Alonso de 
+ Córdova 4355\, local 202\, Vitacura\; tope diario $50.000 según página 
+ general\, sujeto a bases por cuenta y mes\; no acumulable\, excluye propin
+ a y delivery\; feriados y fechas especiales sujetos a decisión del restau
+ rante.\nVigencia hasta 28/02/2027.\nhttps://banco.santander.cl/personas/ta
+ rjetas-de-credito/promociones/amexforfoodies\n\nPortal oficial: https://ba
+ nco.santander.cl/beneficios
+CATEGORIES:Comida y restaurantes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-compras-20261224@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Santander | Bamers 40% · Viuty 15% +2
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nBamers 40%\nCrédito\; tiendas físicas\; tope $40.000\; n
+ o acumulable.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/bene
+ ficios/promociones/bamers-3\n\nViuty 15%\nCrédito y débito\; tienda y vi
+ uty.cl\; código SANTANDER15\; excluye profesionales y facturas\; no acumu
+ lable\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.sant
+ ander.cl/beneficios/promociones/viuty\n\nWild Food 20%\nCrédito y débito
+ \; tienda y thewildfoods.com\; código primeros 6 dígitos\; excluye Whey\
+ ; no acumulable\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://
+ banco.santander.cl/beneficios/promociones/wild-food\n\nMindset 20%\nCrédi
+ to y débito\; mindsetchile.com\; artículos deportivos\; código primeros
+  6 dígitos\; no acumulable\; tope no publicado.\nVigencia hasta 31/12/202
+ 6.\nhttps://banco.santander.cl/beneficios?slug=mindset\n\nPortal oficial: 
+ https://banco.santander.cl/beneficios
+CATEGORIES:Compras y deporte
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-comida-20261225@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Santander | Do Sushi 40% · Work/Café 30% +2
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nDo Sushi 40%\nCrédito\; local y online\; máximo $40.000/
+ pedido\; no acumulable.\nVigencia hasta 31/12/2026.\nhttps://banco.santand
+ er.cl/beneficios/promociones/do-sushi-5\n\nWork/Café 30%\nCrédito y déb
+ ito\; locales y workcafe.cl\; pedir descuento\; sin tope\; revisar horario
+ .\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/beneficios?slug=
+ work-cafe-5\n\nCarmine 40% [WorldMember]\nSolo Crédito WorldMember LATAM 
+ Pass\; local Nueva Costanera 3900\; máximo $100.000/pedido\; no acumulabl
+ e.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/beneficios/prom
+ ociones/carmine\n\nKATŌ 50% [AMEX]\nSolo nuevas American Express Santande
+ r The Platinum Card\, WorldMember Limited\, WorldMember y Platinum LATAM P
+ ass\; presencial Isidora Goyenechea 3275\, local 2\, Las Condes\; tope dia
+ rio $50.000 según página general\, sujeto a bases por cuenta y mes\; no 
+ acumulable\, excluye propina y delivery\; feriados y fechas especiales suj
+ etos a decisión del restaurante.\nVigencia hasta 28/02/2027.\nhttps://ban
+ co.santander.cl/personas/tarjetas-de-credito/promociones/amexforfoodies\n\
+ nPortal oficial: https://banco.santander.cl/beneficios
+CATEGORIES:Comida y restaurantes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-compras-20261225@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Santander | Wild Food 20% · Mindset 20%
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nWild Food 20%\nCrédito y débito\; tienda y thewildfoods.
+ com\; código primeros 6 dígitos\; excluye Whey\; no acumulable\; tope no
+  publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/benefi
+ cios/promociones/wild-food\n\nMindset 20%\nCrédito y débito\; mindsetchi
+ le.com\; artículos deportivos\; código primeros 6 dígitos\; no acumulab
+ le\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santand
+ er.cl/beneficios?slug=mindset\n\nPortal oficial: https://banco.santander.c
+ l/beneficios
+CATEGORIES:Compras y deporte
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-comida-20261226@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Santander | Lumiere Bistró 40%
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nLumiere Bistró 40%\nCrédito\; Puerta del Sol 19\, Las Co
+ ndes\; máximo $40.000/pedido\; no acumulable.\nVigencia hasta 31/12/2026.
+ \nhttps://banco.santander.cl/beneficios?slug=lumiere-bistro\n\nRonda 50% [
+ AMEX]\nSolo nuevas American Express Santander The Platinum Card\, WorldMem
+ ber Limited\, WorldMember y Platinum LATAM Pass\; presencial Av. Nueva Cos
+ tanera 3950\, Vitacura\; tope diario $50.000 según página general\, suje
+ to a bases por cuenta y mes\; no acumulable\, excluye propina y delivery\;
+  feriados y fechas especiales sujetos a decisión del restaurante.\nVigenc
+ ia hasta 28/02/2027.\nhttps://banco.santander.cl/personas/tarjetas-de-cred
+ ito/promociones/amexforfoodies\n\nPortal oficial: https://banco.santander.
+ cl/beneficios
+CATEGORIES:Comida y restaurantes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-compras-20261226@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Santander | Wild Food 20% · Mindset 20%
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nWild Food 20%\nCrédito y débito\; tienda y thewildfoods.
+ com\; código primeros 6 dígitos\; excluye Whey\; no acumulable\; tope no
+  publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/benefi
+ cios/promociones/wild-food\n\nMindset 20%\nCrédito y débito\; mindsetchi
+ le.com\; artículos deportivos\; código primeros 6 dígitos\; no acumulab
+ le\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santand
+ er.cl/beneficios?slug=mindset\n\nPortal oficial: https://banco.santander.c
+ l/beneficios
+CATEGORIES:Compras y deporte
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-comida-20261227@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Santander | Pizzería Popular 40%
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nPizzería Popular 40%\nCrédito\; local Alonso de Córdova
+  4236\, Vitacura\; tope $40.000\; no acumulable.\nVigencia hasta 31/12/202
+ 6.\nhttps://banco.santander.cl/beneficios/promociones/pizzeria-popular\n\n
+ Sicily 50% [AMEX]\nSolo nuevas American Express Santander The Platinum Car
+ d\, WorldMember Limited\, WorldMember y Platinum LATAM Pass\; presencial A
+ lonso de Córdova 4226\, Vitacura\; tope diario $50.000 según página gen
+ eral\, sujeto a bases por cuenta y mes\; no acumulable\, excluye propina y
+  delivery\; feriados y fechas especiales sujetos a decisión del restauran
+ te.\nVigencia hasta 28/02/2027.\nhttps://banco.santander.cl/personas/tarje
+ tas-de-credito/promociones/amexforfoodies\n\nPortal oficial: https://banco
+ .santander.cl/beneficios
+CATEGORIES:Comida y restaurantes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-compras-20261227@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Santander | Wild Food 20% · Mindset 20%
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nWild Food 20%\nCrédito y débito\; tienda y thewildfoods.
+ com\; código primeros 6 dígitos\; excluye Whey\; no acumulable\; tope no
+  publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/benefi
+ cios/promociones/wild-food\n\nMindset 20%\nCrédito y débito\; mindsetchi
+ le.com\; artículos deportivos\; código primeros 6 dígitos\; no acumulab
+ le\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santand
+ er.cl/beneficios?slug=mindset\n\nPortal oficial: https://banco.santander.c
+ l/beneficios
+CATEGORIES:Compras y deporte
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-comida-20261228@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Santander | Kobo Sushi 40% · Work/Café 40% +1
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nKobo Sushi 40%\nCrédito\; local o kobo.cl\; código: prim
+ eros 6 dígitos de tarjeta\; tope $40.000/pedido\; no acumulable.\nVigenci
+ a hasta 31/12/2026.\nhttps://banco.santander.cl/beneficios/promociones/kob
+ o-2\n\nWork/Café 40%\nCrédito y débito\; locales y workcafe.cl\; pedir 
+ descuento\; sin tope\; revisar horario.\nVigencia hasta 31/12/2026.\nhttps
+ ://banco.santander.cl/beneficios?slug=work-cafe-5\n\nVinolia 50% [AMEX]\nS
+ olo nuevas American Express Santander The Platinum Card\, WorldMember Limi
+ ted\, WorldMember y Platinum LATAM Pass\; presencial Alonso de Monroy 2869
+ \, local 5\, Vitacura\; tope diario $50.000 según página general\, sujet
+ o a bases por cuenta y mes\; no acumulable\, excluye propina y delivery\; 
+ feriados y fechas especiales sujetos a decisión del restaurante.\nVigenci
+ a hasta 28/02/2027.\nhttps://banco.santander.cl/personas/tarjetas-de-credi
+ to/promociones/amexforfoodies\n\nPortal oficial: https://banco.santander.c
+ l/beneficios
+CATEGORIES:Comida y restaurantes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-compras-20261228@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Santander | Buffalo Chile 20% · Natura 15% +2
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nBuffalo Chile 20%\nCrédito y débito\; tiendas y buffaloc
+ hile.cl\; código BUFFALOSANTANDER\; compras superiores a $49.990\; acumul
+ able\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santa
+ nder.cl/beneficios/promociones/buffalo-chile\n\nNatura 15%\nCrédito y dé
+ bito\; tiendas físicas\; no acumulable\; excluye outlet\; tope no publica
+ do.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/beneficios?slu
+ g=natura-7\n\nWild Food 20%\nCrédito y débito\; tienda y thewildfoods.co
+ m\; código primeros 6 dígitos\; excluye Whey\; no acumulable\; tope no p
+ ublicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/benefici
+ os/promociones/wild-food\n\nMindset 20%\nCrédito y débito\; mindsetchile
+ .com\; artículos deportivos\; código primeros 6 dígitos\; no acumulable
+ \; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santander
+ .cl/beneficios?slug=mindset\n\nPortal oficial: https://banco.santander.cl/
+ beneficios
+CATEGORIES:Compras y deporte
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-comida-20261229@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Santander | Dominó 40% app / 20% local · Sushi Nikkei 17 40% +3
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nDominó 40% app / 20% local\nCrédito y débito\; app Club
+  Dominó: Cupones y Promos > código primeros 6 dígitos > Banco Santander
+ \; local: solicitar al pagar\; sin tope\; excluye aeropuerto\; no acumulab
+ le.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/beneficios/pro
+ mociones/domino-2\n\nSushi Nikkei 17 40%\nCrédito\; presencial Los Piñon
+ es 011\, Providencia\; máximo $40.000/pedido\; solicitar al pagar\; exclu
+ ye propina\, menú y happy hour\; no acumulable.\nVigencia hasta 31/12/202
+ 6.\nhttps://banco.santander.cl/beneficios/promociones/sushi-nikkei-17\n\nW
+ ork/Café 30%\nCrédito y débito\; locales y workcafe.cl\; pedir descuent
+ o\; sin tope\; revisar horario.\nVigencia hasta 31/12/2026.\nhttps://banco
+ .santander.cl/beneficios?slug=work-cafe-5\n\nPedidosYa Market 40%\nCrédit
+ o Santander\; online PedidosYa Market\; automático al pagar\; tope $10.00
+ 0\; 1 cupón mensual por usuario\; no acumulable. Condiciones en listado o
+ ficial Santander\; día y fecha final corroborados en publicación de dici
+ embre: https://puntoone.cl/pedidosya-market-martes-santander-40/ \; confir
+ mar en app antes de pagar.\nVigencia hasta 31/12/2026.\nhttps://banco.sant
+ ander.cl/beneficios/promociones/pedidosya-market\n\nCnit 50% [AMEX]\nSolo 
+ nuevas American Express Santander The Platinum Card\, WorldMember Limited\
+ , WorldMember y Platinum LATAM Pass\; presencial El Mañío 1632\, Vitacur
+ a\; tope diario $50.000 según página general\, sujeto a bases por cuenta
+  y mes\; no acumulable\, excluye propina y delivery\; feriados y fechas es
+ peciales sujetos a decisión del restaurante.\nVigencia hasta 28/02/2027.\
+ nhttps://banco.santander.cl/personas/tarjetas-de-credito/promociones/amexf
+ orfoodies\n\nPortal oficial: https://banco.santander.cl/beneficios
+CATEGORIES:Comida y restaurantes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-compras-20261229@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Santander | Buffalo Chile 20% · Wild Food 20% +1
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nBuffalo Chile 20%\nCrédito y débito\; tiendas y buffaloc
+ hile.cl\; código BUFFALOSANTANDER\; compras superiores a $49.990\; acumul
+ able\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santa
+ nder.cl/beneficios/promociones/buffalo-chile\n\nWild Food 20%\nCrédito y 
+ débito\; tienda y thewildfoods.com\; código primeros 6 dígitos\; excluy
+ e Whey\; no acumulable\; tope no publicado.\nVigencia hasta 31/12/2026.\nh
+ ttps://banco.santander.cl/beneficios/promociones/wild-food\n\nMindset 20%\
+ nCrédito y débito\; mindsetchile.com\; artículos deportivos\; código p
+ rimeros 6 dígitos\; no acumulable\; tope no publicado.\nVigencia hasta 31
+ /12/2026.\nhttps://banco.santander.cl/beneficios?slug=mindset\n\nPortal of
+ icial: https://banco.santander.cl/beneficios
+CATEGORIES:Compras y deporte
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-comida-20261230@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Santander | Streat Burger 40% · Gorilas 30% +3
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nStreat Burger 40%\nCrédito\; locales Santiago/carretera y
+  delivery PedidosYa\; tope $40.000/pedido\; 2 cupones semanales/persona\; 
+ excluye helados y combo full\; no acumulable.\nVigencia hasta 31/12/2026.\
+ nhttps://banco.santander.cl/beneficios?slug=streat-burger-2\n\nGorilas 30%
+ \nCrédito y débito\; Av. Vitacura 3396\; tope $40.000/pedido\; pedir des
+ cuento\; excluye propina\, menú y happy hour\; no acumulable.\nVigencia h
+ asta 31/12/2026.\nhttps://banco.santander.cl/beneficios/promociones/gorila
+ s\n\nWork/Café 30%\nCrédito y débito\; locales y workcafe.cl\; pedir de
+ scuento\; sin tope\; revisar horario.\nVigencia hasta 31/12/2026.\nhttps:/
+ /banco.santander.cl/beneficios?slug=work-cafe-5\n\nPiegari 40% [WorldMembe
+ r Limited]\nSolo Crédito WorldMember Limited LATAM Pass\; local Nueva Cos
+ tanera 4092\, Vitacura\; tope $100.000\; excluye propina\, menú y happy h
+ our\; no acumulable.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.
+ cl/beneficios/promociones/piegari-2\n\nLa Mesa 50% [AMEX]\nSolo nuevas Ame
+ rican Express Santander The Platinum Card\, WorldMember Limited\, WorldMem
+ ber y Platinum LATAM Pass\; presencial Alonso de Córdova 2767\, Vitacura\
+ ; tope diario $50.000 según página general\, sujeto a bases por cuenta y
+  mes\; no acumulable\, excluye propina y delivery\; feriados y fechas espe
+ ciales sujetos a decisión del restaurante.\nVigencia hasta 28/02/2027.\nh
+ ttps://banco.santander.cl/personas/tarjetas-de-credito/promociones/amexfor
+ foodies\n\nPortal oficial: https://banco.santander.cl/beneficios
+CATEGORIES:Comida y restaurantes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-compras-20261230@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Santander | Buffalo Chile 20% · Natura 15% +2
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nBuffalo Chile 20%\nCrédito y débito\; tiendas y buffaloc
+ hile.cl\; código BUFFALOSANTANDER\; compras superiores a $49.990\; acumul
+ able\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santa
+ nder.cl/beneficios/promociones/buffalo-chile\n\nNatura 15%\nCrédito y dé
+ bito\; tiendas físicas\; no acumulable\; excluye outlet\; tope no publica
+ do.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/beneficios?slu
+ g=natura-7\n\nWild Food 20%\nCrédito y débito\; tienda y thewildfoods.co
+ m\; código primeros 6 dígitos\; excluye Whey\; no acumulable\; tope no p
+ ublicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/benefici
+ os/promociones/wild-food\n\nMindset 20%\nCrédito y débito\; mindsetchile
+ .com\; artículos deportivos\; código primeros 6 dígitos\; no acumulable
+ \; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.santander
+ .cl/beneficios?slug=mindset\n\nPortal oficial: https://banco.santander.cl/
+ beneficios
+CATEGORIES:Compras y deporte
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-comida-20261231@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Santander | La Yunta 40% · Calle y Barrio 30% +2
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nLa Yunta 40%\nCrédito\; local Manuel Montt 748\, Providen
+ cia\, El Bosque Central 18\, Las Condes\, o Tabancura 1344\, Vitacura\; to
+ pe $40.000/pedido\; no acumulable.\nVigencia hasta 31/12/2026.\nhttps://ba
+ nco.santander.cl/beneficios/promociones/la-yunta-2\n\nCalle y Barrio 30%\n
+ Crédito\; Manuel Claro 299\, Providencia\; tope $40.000/pedido\; solicita
+ r descuento\; excluye propina\, menú y happy hour\; no acumulable.\nVigen
+ cia hasta 31/12/2026.\nhttps://banco.santander.cl/beneficios/promociones/c
+ alle-y-barrio\n\nWork/Café 30%\nCrédito y débito\; locales y workcafe.c
+ l\; pedir descuento\; sin tope\; revisar horario.\nVigencia hasta 31/12/20
+ 26.\nhttps://banco.santander.cl/beneficios?slug=work-cafe-5\n\nLa Dicha 50
+ % [AMEX]\nSolo nuevas American Express Santander The Platinum Card\, World
+ Member Limited\, WorldMember y Platinum LATAM Pass\; presencial Alonso de 
+ Córdova 4355\, local 202\, Vitacura\; tope diario $50.000 según página 
+ general\, sujeto a bases por cuenta y mes\; no acumulable\, excluye propin
+ a y delivery\; feriados y fechas especiales sujetos a decisión del restau
+ rante.\nVigencia hasta 28/02/2027.\nhttps://banco.santander.cl/personas/ta
+ rjetas-de-credito/promociones/amexforfoodies\n\nPortal oficial: https://ba
+ nco.santander.cl/beneficios
+CATEGORIES:Comida y restaurantes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+BEGIN:VEVENT
+UID:santander-rewards-compras-20261231@calendar
+DTSTAMP:20261217T063200Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Santander | Bamers 40% · Viuty 15% +2
+DESCRIPTION:Selección de beneficios comprobados para Santiago y online. Re
+ visión 17/12/2026. Confirma elegibilidad\, stock\, horario y feriados ant
+ es de pagar.\n\nBamers 40%\nCrédito\; tiendas físicas\; tope $40.000\; n
+ o acumulable.\nVigencia hasta 31/12/2026.\nhttps://banco.santander.cl/bene
+ ficios/promociones/bamers-3\n\nViuty 15%\nCrédito y débito\; tienda y vi
+ uty.cl\; código SANTANDER15\; excluye profesionales y facturas\; no acumu
+ lable\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://banco.sant
+ ander.cl/beneficios/promociones/viuty\n\nWild Food 20%\nCrédito y débito
+ \; tienda y thewildfoods.com\; código primeros 6 dígitos\; excluye Whey\
+ ; no acumulable\; tope no publicado.\nVigencia hasta 31/12/2026.\nhttps://
+ banco.santander.cl/beneficios/promociones/wild-food\n\nMindset 20%\nCrédi
+ to y débito\; mindsetchile.com\; artículos deportivos\; código primeros
+  6 dígitos\; no acumulable\; tope no publicado.\nVigencia hasta 31/12/202
+ 6.\nhttps://banco.santander.cl/beneficios?slug=mindset\n\nPortal oficial: 
+ https://banco.santander.cl/beneficios
+CATEGORIES:Compras y deporte
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+URL:https://banco.santander.cl/beneficios
+END:VEVENT
+END:VCALENDAR
